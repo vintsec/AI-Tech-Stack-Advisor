@@ -1,0 +1,6 @@
+{
+  "name": "{ DEV } _ | AI Tech Stack Advisor & Engineering Consultancy",
+  "description": "Pragmatic technical consultancy and interactive AI tools suite featuring the live AI Tech Stack Advisor, ROI & runway calculators, and developer utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
