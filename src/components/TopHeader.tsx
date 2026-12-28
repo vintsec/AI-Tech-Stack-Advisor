@@ -25,7 +25,7 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           className="font-mono text-[15px] font-bold tracking-tight text-slate-950 transition-opacity hover:opacity-80 whitespace-nowrap shrink-0 dark:text-white"
         >
-          {'{ DEV } _'}
+          {'Tech Stack Advisor'}
         </button>
 
         {/* Right: Query Log, Accessibility & Dark/Light Theme Toggles */}
